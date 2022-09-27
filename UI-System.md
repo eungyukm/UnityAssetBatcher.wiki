@@ -11,5 +11,5 @@ UI 구조는 전체 구조는 아래와 같습니다.
 4. Prop      
  - Prop을 관리하는 UI    
 
-5. TopPanel
+5. TopPanel      
 [[https://github.com/eungyukm/UnityAssetBatcher/blob/main/Docs/UI/AssetBatcherUIManager.png]]       
