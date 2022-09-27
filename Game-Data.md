@@ -1,6 +1,6 @@
 Game Data는 배치 오브젝트의 정보를 담고 있는 ScriptableObject입니다.         
 
-1. Game Data 구성        
+1.Game Data 구성        
 1.1 Decks              
  - Deck의 경우는 Addressables의 Label 정보를 담고 있습니다.         
 
