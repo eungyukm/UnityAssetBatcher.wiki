@@ -2,7 +2,7 @@ Addressables Groups의 구성은 크게 CardData, SceneData, LogicScriptableObje
 
 CardData
 ============     
-01. Card의 데이터는 아래와 같이 각 항목별로 Labels를 구성하고, ScriptableObject를 Gropu으로 지정했습니다.          
+01. Card의 데이터는 아래와 같이 각 항목별로 Labels를 구성하고, ScriptableObject를 Group으로 지정했습니다.          
 [[https://github.com/eungyukm/UnityAssetBatcher/blob/main/Docs/GameData/GameData_04.png]]        
 
 02. Scene의 구성은 아래와 같습니다.      
